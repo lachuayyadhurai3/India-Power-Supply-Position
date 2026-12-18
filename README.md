@@ -67,7 +67,8 @@ A system can meet most of its energy requirement on average and still fail at pe
 
 > 📸 **Screenshot:**
 >
-> <img width="769" height="435" alt="Dashboard" src="https://github.com/user-attachments/assets/6fc90987-92f8-4ad7-85fa-cd16cb51dc18" />
+> <img width="759" height="431" alt="Dashboard" src="https://github.com/user-attachments/assets/e64c00f8-b862-4597-98cb-7c0bbbef426b" />
+
 
 
 ---
@@ -138,9 +139,10 @@ A **Calendar** table (`Calendar.Year`) drives the long-term trend view.
 ```text  
 .  
 ├── README.md  
-├── Power supply position energy and peak.pbix   # Power BI report  
-└── images/  
-    └── dashboard.png                            # Dashboard screenshot (to add)  
+├── Power supply position energy and peak.pbix   # Power BI report
+├── power-supply-position-energy-and-peak.csv    # Raw CSV File
+└── Images/  
+    └── Dashboard.png                            # Dashboard screenshot  
 ```
 
 To refresh with newer data, keep the same table and column names (`state_name`, `region`, `peak_demand`, `peak_met`, `peak_not_met`, plus the energy requirement/supply fields) and the existing visuals and measures will update automatically.
