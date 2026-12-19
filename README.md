@@ -138,11 +138,13 @@ A **Calendar** table (`Calendar.Year`) drives the long-term trend view.
 
 ```text  
 .  
-├── README.md  
-├── Power supply position energy and peak.pbix   # Power BI report
-├── power-supply-position-energy-and-peak.csv    # Raw CSV File
+├── README.md                                               # Readme File
+├── Power supply position energy and peak.pbix              # Power BI Report
+├── power-supply-position-energy-and-peak.csv               # Raw CSV File
 └── Images/  
-    └── Dashboard.png                            # Dashboard screenshot  
+    └── Dashboard.png                                       # Dashboard Screenshot
+└── Documentation/  
+    └──Power_Supply_Position_Project_Documentation.pdf      # Project Documentation
 ```
 
 To refresh with newer data, keep the same table and column names (`state_name`, `region`, `peak_demand`, `peak_met`, `peak_not_met`, plus the energy requirement/supply fields) and the existing visuals and measures will update automatically.
